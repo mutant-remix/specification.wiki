@@ -1,0 +1,1 @@
+In an effort to look good and effectively communicate the emoji’s message on backgrounds of all shades outlines should be employed. These outlines should be  black. 
