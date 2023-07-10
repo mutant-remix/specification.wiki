@@ -1,1 +1,0 @@
-You can view the available colours [here](https://github.com/mutant-remix/mutant-remix/tree/master/assets/manifest/colors).
