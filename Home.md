@@ -1,12 +1,12 @@
-This wiki contains the specification for creating emojis for the Mutant Remix project.
+## Welcome
+This wiki contains the specification for the Mutant Remix emoji pack project. It details the guidelines that should be followed when designing emojis.
 
-You can get started by exploring the wiki or, alternatively, downloading the latest [.pdf](https://github.com/mutant-remix/specification/blob/main/pdf/Mutant%20Remix%20Design%20Guidelines.pdf) version for a more visual representation of the spec.
+### Using This Specification
+The details outlined in this specification assume you have read the [Contribution Guide](https://github.com/mutant-remix/mutant-remix/blob/master/CONTRIBUTING.md). The contribution guide explains how to format your emojis for inclusion and how to release them. This specification merely details the design guidelines that should be followed when designing the emojis.
 
-If you are interested in contributing then you should check out the [contributing guide](https://github.com/mutant-remix/mutant-remix/blob/master/CONTRIBUTING.md) for more information on how to get started.
+Once you've familiarised yourself with the Contribution Guide you can get started by exploring this wiki or, alternatively, downloading the latest [.pdf](https://github.com/mutant-remix/specification/blob/main/pdf/Mutant%20Remix%20Design%20Guidelines.pdf) version for a more visual representation of the spec.
 
----
+### Issues
+Should you find any issues with this spec please drop by the [Revolt server](https://rvlt.gg/kcTDntf1) so we can fix it up. You can also [make an issue](https://github.com/mutant-remix/specification/issues/new/choose) in this repo for us to review.
 
-The Mutant Remix emoji pack is a combination of the legacy Android blob emojis and the Mutant Standard emojis.
-![image](https://github.com/mutant-remix/specification/assets/84255570/4bddff54-dd9c-49af-a7bd-228267e0b993)
-
-When designing an emoji for the pack you should view and reference both of these packs to know what to create and the style to create it. As a general rule you should attempt to replicate Mutant Standard with the unique shapes of the legacy Android blob emoji pack.
+Happy emoji making.
