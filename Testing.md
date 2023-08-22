@@ -6,3 +6,4 @@ As the emojis will often be displayed at a small size it is worthwhile to see ho
 
 ## Colour
 Mutant remix emojis can be used in a wide range of contexts and, as such should be tested on a range of background colours. If you have applied the section on [Lines & Outlines](https://github.com/mutant-remix/specification/wiki/Lines-&-Outlines) correctly then it should be properly legible.
+![image](https://github.com/mutant-remix/specification/blob/main/resources/colour.svg)
